@@ -133,11 +133,6 @@ Correct association ranked first in the preliminary two-epoch experiment.
 - Avoid overfitting and training/test leakage.
 - Compare ML performance against a non-ML baseline.
 
-## Development Preferences
-
-The project owner understands astronomy and mathematics but is new to machine learning. Explain the scientific purpose of each major component before implementing it.
-
-Prioritize a complete working hackathon prototype over unnecessary complexity. Preserve working code and use Git commits at milestones.
 
 ## Current Stopping Point
 
